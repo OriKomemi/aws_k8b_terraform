@@ -1,0 +1,31 @@
+# AWS Configuration
+aws_region   = "us-west-2"
+project_name = "task-manager"
+environment  = "dev"
+
+# VPC Configuration
+vpc_cidr             = "10.0.0.0/16"
+availability_zones   = ["us-west-2a", "us-west-2b"]
+public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.11.0/24", "10.0.12.0/24"]
+enable_nat_gateway   = true
+
+# EKS Configuration
+kubernetes_version = "1.28"
+eks_desired_size   = 2
+eks_min_size       = 1
+eks_max_size       = 4
+eks_instance_types = ["t3.medium"]
+eks_capacity_type  = "ON_DEMAND"
+eks_disk_size      = 20
+
+# RDS Configuration (Optional - only needed if using RDS module)
+# rds_postgres_version        = "15.4"
+# rds_instance_class          = "db.t3.micro"
+# rds_allocated_storage       = 20
+# rds_max_allocated_storage   = 100
+# rds_database_name           = "taskdb"
+# rds_master_username         = "postgres"
+# rds_backup_retention_period = 7
+# rds_skip_final_snapshot     = true
+# rds_deletion_protection     = false
