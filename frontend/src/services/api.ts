@@ -1,8 +1,8 @@
 import axios from 'axios';
-import { Task, TaskCreate, TaskUpdate, TaskListResponse } from '../types/task';
+import type { Task, TaskCreate, TaskUpdate, TaskListResponse } from '../types/task';
 
 // Get API URL from environment variable or use default
-const API_BASE_URL = process.env.REACT_APP_API_URL || 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 const API_URL = `${API_BASE_URL}/api/v1`;
 
 const api = axios.create({

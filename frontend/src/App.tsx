@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Task, TaskCreate } from './types/task';
+import { useState, useEffect } from 'react';
+import type { Task, TaskCreate } from './types/task';
 import { taskApi } from './services/api';
 
 function App() {

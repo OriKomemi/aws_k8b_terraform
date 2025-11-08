@@ -32,6 +32,12 @@ yarn-error.log*
 build/
 dist/
 
+# Template files
+**/README.md
+**/App.css
+**/assets/react.svg
+**/public/vite.svg
+
 # Environment variables
 .env
 .env.local
